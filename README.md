@@ -1,5 +1,7 @@
 # Host-Inn — Hotel Reservation System
 
+<img src="Sistema-Web/src/public/logo1.png" width="700">
+
 A full-stack hotel reservation system built with **Node.js, Express, MySQL, and Handlebars**, featuring role-based access control, reservation workflows, and a database-driven business logic architecture using stored procedures.
 It was made as an academic project (2022) and later revisited for documentation and portfolio purposes.
 
@@ -90,18 +92,32 @@ The system implements **business logic directly in MySQL using stored procedures
 
 Base de datos/ # SQL scripts & stored procedures
 
+│
+
 Sistema-Web/
+
 │
+
 ├── src/
+
 │ ├── database.js # DB connection pool
+
 │ ├── index.js # App entry point
+
 │ ├── keys.js # DB credentials
+
 │ │
+
 │ ├── routes/ # Express routes
+
 │ ├── lib/ # Helpers (Handlebars config)
+
 │ ├── public/ # Static assets (CSS, images)
+
 │ └── views/ # Handlebars templates
+
 │
+
 └── package.json
 
 ---
@@ -116,8 +132,6 @@ This project heavily relies on MySQL stored procedures for core operations:
 - Reservation handling (`RegistroReservacion`)
 - Hotel and room management (`RegistrarHotel`, `IngresarHabitacion`)
 - Data queries optimized via procedures
-
-👉 This approach centralizes business rules in the database layer, ensuring consistency and reducing backend complexity.
 
 ---
 
@@ -154,8 +168,6 @@ http://localhost:3000
 
 ## Screenshots
 
-> Add screenshots of key flows:
-
 ### Home Page
 
 <img src="screenshots/Image1.png" width="500">
@@ -190,7 +202,7 @@ http://localhost:3000
 
 ## Authors
 
-Keylor Calderón and Jhonny Picado Vega
+Keylor Calderón Vega and Jhonny Picado Vega
 
 ---
 
