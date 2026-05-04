@@ -1,0 +1,79 @@
+<!--Importa el css del alto gerente -->
+<link rel='stylesheet' href="/css/altoGerente.css">
+
+<!-- Navegación para el modulo del gerente-->
+<ul class="nav justify-content-end" style="background-color: black;">
+    <li class="nav-item">
+        <a class="nav-link" href="/administrador/gerente/{{admin.Id}}">Gestión Recepcionistas</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link" href="/administrador/gerente/verReservaciones/{{admin.Id}}">Ver Reservaciones</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link" href="/">Cerrar Sesión</a>
+    </li>
+</ul>
+<div>
+    <h2 class="abs-center" style="color: gold;"> Bienvenido al módulo de Gerente</h2>
+    <h3 class="abs-center" style="color: black;">{{admin.Nombre}} {{admin.Apellidos}}</h3>
+</div>
+<hr size="8px" color="black" />
+<h2 style="text-align: center; color:blue; font-weight: bold;">Recepcionistas</h2>
+<div>
+    <div class="abs-center">
+        <table class="table table-bordered" style="width: 1200px; text-align: center;">
+            <thead style="font-size: 25px; color: white;">
+                <tr>
+                    <th class="bg-secondary" scope="col"> Usuario </th>
+                    <th class="bg-secondary" scope="col"> Nombre </th>
+                    <th class="bg-secondary" scope="col"> Apellidos </th>
+                    <th class="bg-secondary" scope="col"> Identificación </th>
+                    <th class="bg-secondary" scope="col"> Descripción del puesto </th>
+                    <th class="bg-secondary" scope="col"> Editar </th>
+                    <th class="bg-secondary" scope="col"> Eliminar </th>
+                </tr>
+            </thead>
+            <tbody>
+                {{#each recepcionistas}}
+                <tr>
+                     <td class="table-light" style="font-size: 20px;">
+                        {{Usuario}}
+                    </td>
+                    <td class="table-light" style="font-size: 20px;">
+                        {{Nombre}}
+                    </td>
+                    <td class="table-light" style="font-size: 20px;">
+                        {{Apellidos}}
+                    </td>
+                    <td class="table-light" style="font-size: 20px;">
+                        {{NumeroIdentificacion}}
+                    </td>
+                    <td class="table-light" style="font-size: 20px;">
+                        {{DescripcionPuesto}}
+                    </td>
+                    <td class="table-light" style="font-size: 20px;">
+                        <a href="/administrador/gerente/editarRecepcionista/{{../admin.Id}}/{{Id}}">
+                            <input type="button" type="submit" class="btn btn-primary btn-block" style="width: 100px;"
+                                value="Modificar">
+                        </a>
+                    </td>
+                    <td class="table-light" style="font-size: 20px;">
+                        <a href="/administrador/gerente/eliminarRecepcionista/{{../admin.Id}}/{{Id}}">
+                            <input type="button" type="submit" class="btn btn-danger btn-block" style="width: 100px;"
+                                value="Eliminar">
+                        </a>
+                    </td>
+                </tr>
+                {{/each}}
+            </tbody>
+        </table>
+    </div>
+</div>
+<br>
+
+<div class="abs-center">
+    <a href="/administrador/gerente/ingresarRecepcionista/{{admin.Id}}">
+        <input type="button" type="submit" class="btn btn-dark btn-block" style="width: 200px;"
+            value="Registrar Recepcionistas">
+    </a>
+</div>

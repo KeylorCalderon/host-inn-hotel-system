@@ -1,0 +1,37 @@
+<link rel='stylesheet' href="/css/registroTarjeta.css">
+
+<div  style="display: flex; align-items: center; justify-content: center; text-align: center;">
+    <div style="margin-top:-3%; margin-bottom: -3%"><img src="/logo3.png" alt="Logo de la empresa" width="200" height="200"></div>
+</div>
+<br>
+
+<div class="container">
+    <div class="abs-center">
+        <div class="card text-center">
+            <div class="card-header text-white text-center " style="background-color: gold;">
+                <h3>Ingrese sus datos bancarios</h3>
+            </div>
+            <div class="card-body text-center" style="background-color: black;">
+                <form action="/registro/ingresarTarjeta/{{idHotel}}/{{idCliente}}" method="POST">
+                    <div class="form-group">
+                        <input type="text" class="form-control text-center" placeholder="Titular" name="titular" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="number" class="form-control text-center" placeholder="Número" name="numero"
+                            required>
+                    </div>
+                    <div class="form-group">
+                        <input type="number" class="form-control text-center" placeholder="Código de Seguridad" name="csv" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="date" class="form-control text-center" placeholder="Fecha Vencimiento" name="fechaVence" required>
+                    </div>
+                    <div class="form-group">
+                        <button type="submit" class="btn btn-primary btn-block">Ingresar</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    <br><br>
+</div>

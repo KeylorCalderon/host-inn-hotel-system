@@ -1,0 +1,22 @@
+body{
+    background: #fffc00;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to right, #ffffff, #d6d59c);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to right, #ffffff, #c7c68e); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+    font-family: 'Patrick Hand', cursive;
+}
+.abs-center {
+    display: flex;
+    justify-content: center;
+}
+
+h1,
+h2,
+h3,
+h5,
+h6 {
+  color: hsl(0, 0%, 89%);
+}
+
+.box {
+    display: flex;
+}

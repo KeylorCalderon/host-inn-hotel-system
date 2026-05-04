@@ -1,0 +1,120 @@
+<!--Importa el css del alto gerente -->
+<link rel='stylesheet' href="/css/altoGerente.css">
+
+<!-- Navegación para el modulo del gerente-->
+<ul class="nav justify-content-end" style="background-color: black;">
+    <li class="nav-item">
+        <a class="nav-link" href="/administrador/gerente/{{idAdmin}}">Gestión Recepcionistas</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link" href="/administrador/gerente/verReservaciones/{{idAdmin}}">Ver Reservaciones</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link" href="/">Cerrar Sesión</a>
+    </li>
+</ul>
+
+<div>
+    <h2 class="abs-center" style="color: gold;"> Lista de Reservaciones</h2>
+</div>
+<br>
+<div>
+    <h3 class="abs-center" style="color: black;"> Reservaciones Pasadas</h3>
+    <div class="abs-center">
+        <table class="table table-bordered" style="width: 1200px; text-align: center;">
+            <thead style="font-size: 25px; color: white;">
+                <tr>
+                    <th class="bg-secondary" scope="col"> Número </th>
+                    <th class="bg-secondary" scope="col"> Nombre Cliente </th>
+                    <th class="bg-secondary" scope="col"> Fecha Entrada </th>
+                    <th class="bg-secondary" scope="col"> Fecha Salida </th>
+                    <th class="bg-secondary" scope="col"> Cantidad Personas </th>
+                    <th class="bg-secondary" scope="col"> Estado Pago </th>
+                    <th class="bg-secondary" scope="col"> Hotel </th>
+                    <th class="bg-secondary" scope="col"> Precio </th>
+                </tr>
+            </thead>
+            <tbody>
+                {{#each reservasPasadas}}
+                <tr>
+                    <td class="table-light" style="font-size: 20px;">
+                        {{Id}}
+                    </td>
+                    <td class="table-light" style="font-size: 20px;">
+                        {{nombreCliente}} {{Apellidos}}
+                    </td>
+                    <td class="table-light" style="font-size: 20px;">
+                        {{FechaEntrada}}
+                    </td>
+                    <td class="table-light" style="font-size: 20px;">
+                        {{FechaSalida}}
+                    </td>
+                    <td class="table-light" style="font-size: 20px;">
+                        {{CantidadAdultos}}
+                    </td>
+                    <td class="table-light" style="font-size: 20px;">
+                        {{Estado}}
+                    </td>
+                    <td class="table-light" style="font-size: 20px;">
+                        {{nombreHotel}}
+                    </td>
+                    <td class="table-light" style="font-size: 20px;">
+                        {{Total}}
+                    </td>
+                </tr>
+                {{/each}}
+            </tbody>
+        </table>
+    </div>
+</div>
+<br>
+<div>
+    <h3 class="abs-center" style="color: black;"> Reservaciones Futuras</h3>
+    <div class="abs-center">
+        <table class="table table-bordered" style="width: 1200px; text-align: center;">
+            <thead style="font-size: 25px; color: white;">
+                <tr>
+                    <th class="bg-secondary" scope="col"> Número </th>
+                    <th class="bg-secondary" scope="col"> Nombre Cliente </th>
+                    <th class="bg-secondary" scope="col"> Fecha Entrada </th>
+                    <th class="bg-secondary" scope="col"> Fecha Salida </th>
+                    <th class="bg-secondary" scope="col"> Cantidad Personas </th>
+                    <th class="bg-secondary" scope="col"> Estado Pago </th>
+                    <th class="bg-secondary" scope="col"> Hotel </th>
+                    <th class="bg-secondary" scope="col"> Precio </th>
+                </tr>
+            </thead>
+            <tbody>
+                {{#each reservasFuturas}}
+                <tr>
+                    <td class="table-light" style="font-size: 20px;">
+                        {{Id}}
+                    </td>
+                    <td class="table-light" style="font-size: 20px;">
+                        {{nombreCliente}} {{Apellidos}}
+                    </td>
+                    <td class="table-light" style="font-size: 20px;">
+                        {{FechaEntrada}}
+                    </td>
+                    <td class="table-light" style="font-size: 20px;">
+                        {{FechaSalida}}
+                    </td>
+                    <td class="table-light" style="font-size: 20px;">
+                        {{CantidadAdultos}}
+                    </td>
+                    <td class="table-light" style="font-size: 20px;">
+                        {{Estado}}
+                    </td>
+                    <td class="table-light" style="font-size: 20px;">
+                        {{nombreHotel}}
+                    </td>
+                    <td class="table-light" style="font-size: 20px;">
+                        {{Total}}
+                    </td>
+                </tr>
+                {{/each}}
+            </tbody>
+        </table>
+    </div>
+</div>
+<br>

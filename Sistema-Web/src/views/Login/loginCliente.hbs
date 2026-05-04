@@ -1,0 +1,32 @@
+<!--Importa el css del login -->
+<link rel='stylesheet' href="/css/login.css">
+
+<div class="container">
+    <div class="abs-center">
+        <div class="card text-center">
+            <div class="card-header bg-warning text-white text-center">
+                <h3>¡Inicie Sesión, Por Favor!</h3>
+            </div>
+            <div class="card-body bg-dark text-center">
+                <form action="/registro/validarCliente/{{idHotel}}" method="POST">
+                    <div class="form-group">
+                        <input type="text" class="form-control text-center" placeholder="Usuario" name="user" required>
+                    </div>
+                    <br>
+                    <div class="form-group">
+                        <input type="password" class="form-control text-center" placeholder="Contraseña" name="password"
+                            required>
+                    </div>
+                    <br>
+                    <div class="form-group">
+                        <button type="submit" class="btn btn-primary btn-block">Ingresar</button>
+                    </div>
+                    <br>
+                    <div>
+                        <a href="/registro/registroCliente/{{idHotel}}">¡Registrarse!</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

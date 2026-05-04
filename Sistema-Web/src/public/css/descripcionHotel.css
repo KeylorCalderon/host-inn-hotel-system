@@ -1,0 +1,10 @@
+.abs-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+body{
+  background-image: linear-gradient(120deg, #fdfbfb 0%, #ebedee 100%);
+  background-image: linear-gradient(120deg, #fdfbfb 0%, #ebedee 100%);
+}

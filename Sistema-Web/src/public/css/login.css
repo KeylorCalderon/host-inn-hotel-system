@@ -1,0 +1,25 @@
+body{
+    background: #d6bdbd;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to right, #94a17a, #bd9a9a);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to right, #acbb90, #c5a5a5); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+}
+
+.abs-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 95vh;
+  }
+
+.error{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: burlywood;
+  background-color: black;
+  font-family: 'Dela Gothic One', cursive;
+}
+
+.form {
+    width: 650px;
+  }

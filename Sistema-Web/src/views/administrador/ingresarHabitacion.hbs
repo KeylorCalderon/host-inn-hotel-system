@@ -1,0 +1,62 @@
+<link rel='stylesheet' href="/css/registroTarjeta.css">
+
+<div style="display: flex; align-items: center; justify-content: center; text-align: center;">
+    <div style="margin-top:-3%; margin-bottom: -3%"><img src="/logo3.png" alt="Logo de la empresa" width="200"
+            height="200"></div>
+</div>
+<br>
+
+<div class="container">
+    <div class="abs-center">
+        <div class="card text-center">
+            <div class="card-header text-white text-center " style="background-color: gold;">
+                <h3>Ingrese los datos de la habitación</h3>
+            </div>
+            <div class="card-body text-center" style="background-color: black;">
+                <form action="/administrador/altoGerente/insertarHabitacionBD/{{idAdmin}}/{{idHotel}}" method="POST">
+                    <div class="form-group">
+                        <input type="number" class="form-control text-center" placeholder="Cantidad Habitaciones"
+                            name="cantidad" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" class="form-control text-center" placeholder="Dimensión" name="dimension"
+                            required>
+                    </div>
+                    <div class="form-group">
+                        <input type="number" class="form-control text-center" placeholder="Cantidad Camas"
+                            name="cantCamas" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="number" class="form-control text-center" placeholder="Precio por noche"
+                            name="precio" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="facilidades" placeholder="Facilidades" cols="30" rows="8" required></textarea>
+                    </div>
+                    <div class="form-group">
+                        <select name="tipoHabitacion" required>
+                            {{#each tipos}}
+                            <option value="{{Id}}">{{Nombre}}</option>
+                            {{/each}}
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <input type="file" name="imagen" required />
+                    </div>
+                    <div class="form-group">
+                        <button type="submit" class="btn btn-primary btn-block">Registrar Habitación</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    <br>
+    <div style="    display: flex;
+    align-items: center;
+    justify-content: center;">
+        <form action="/administrador/altoGerente/finalizarHotel" method="POST">
+            <button type="submit" class="btn btn-warning btn-block" style="width: 150px;" name="idAdmin"
+                value="{{idAdmin}}">Finalizar Inserción</button>
+        </form>
+    </div>
+</div>

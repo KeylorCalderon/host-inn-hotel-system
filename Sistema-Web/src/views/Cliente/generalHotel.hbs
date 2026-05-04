@@ -1,0 +1,47 @@
+<!--Importa el css del login -->
+<link rel='stylesheet' href="/css/descripcionHotel.css">
+
+<!-- Navegación para seleccionar buscar y reservar o para ver la info general del hotel, siempre se pasa el hotel por el id-->
+<ul class="nav justify-content-end" style="background-color: black;">
+  <li class="nav-item">
+    <a class="nav-link" href="/hotel/{{idHotel}}">Información de Servicios</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="/registro/loginCliente/{{idHotel}}">Buscar & Reservar</a>
+  </li>
+</ul>
+
+<div class="abs-center">
+  <h1 style="color: gold;">{{hotel.Nombre}}</h1>
+</div>
+
+
+<hr size="8px" color="black" />
+<div style="display: flex;">
+  <p style="flex-direction: column; padding-left: 4%;">
+    <b>Ubicación:</b> {{hotel.Ubicacion}} <br />
+    <b>Descripcion hotel:</b> {{hotel.Descripcion}}<br />
+    <b>Facilidades:</b> <br />{{hotel.Comodidades}}
+  </p>
+  <img  style="margin-left: 10%;"width="400" height="225" src="data:image/png;base64,{{hotel.Foto}}" ;
+    alt="Imagen del hotel;">
+</div>
+<hr size="8px" color="black" />
+
+<div class="abs-center">
+  <h2 style="color: gold;">Habitaciones</h2>
+</div>
+
+<div class="abs-center">
+  <ol class="list-group list-group-numbered">
+    {{#each habitaciones}}
+    <li class="list-group-item d-flex justify-content-between align-items-start">
+      <div class="ms-2 me-auto">
+        <div class="fw-bold">{{TipoHabitacion}}</div>
+        {{Descripcion}}
+      </div>
+    </li>
+    {{/each}}
+  </ol>
+
+</div>

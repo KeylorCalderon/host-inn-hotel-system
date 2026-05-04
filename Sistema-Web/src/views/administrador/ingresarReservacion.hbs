@@ -1,0 +1,67 @@
+<!--Importa el css del registro -->
+<link rel='stylesheet' href="/css/registro.css">
+
+
+<div style="background-color: whitesmoke; display: flex; align-items: center;">
+    <div style="margin-top:-3%; margin-bottom: -3%"><img src="/logo2.png" alt="Logo de la empresa" width="200"
+            height="200"></div>
+    <div style="justify-content: center; flex: 1 0; justify-content: center; text-align: center;">
+        <br>
+        <h3>Registro de Reservación</h3>
+    </div>
+</div>
+<br>
+
+
+<div class="container">
+    <div class="abs-center">
+        <div class="card text-center">
+            <div class="card-header bg-warning text-white text-center ">
+                <h3>¡Reservación!</h3>
+            </div>
+            <div class="card-body text-center" style="background-color: yellow;">
+                <form action="/administrador/recepcionista/ingresarReservacionBD/{{idAdmin}}/{{idHotel}}" method="POST">
+                    <div class="form-group">
+                        <input type="number" min="1" class="form-control text-center" placeholder="Cantidad Personas"
+                            name="cantAdultos" required>
+                    </div>
+                    <div class="form-group">
+                        Fecha Entrada
+                        <input type="date" class="form-control text-center" placeholder="Fecha Entrada"
+                            name="fechaEntrada" required>
+                    </div>
+                    <div class="form-group">
+                        Fecha Salida
+                        <input type="date" class="form-control text-center" placeholder="Fecha Salida"
+                            name="fechaSalida" required>
+                    </div>
+                    <div class="form-group">
+                        Cliente
+                        <select name="cliente" class="form-control text-center" required>
+                            {{#each clientes}}
+                            <option value="{{Id}}">{{Nombre}} {{Apellidos}}</option>
+                            {{/each}}
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        Tipo Habitación
+                        <select name="habitacion" class="form-control text-center" required>
+                            {{#each habitaciones}}
+                            <option value="{{Id}}">{{TipoHabitacion}}, Precio: {{PrecioXNoche}}</option>
+                            {{/each}}
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <input type="number" min="1" class="form-control text-center"
+                            placeholder="Cantidad Habitaciones" name="cantidadHabitaciones" required>
+                    </div>
+
+                    <div class="form-group">
+                        <button type="submit" class="btn btn-dark btn-block">Ingresar</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    <br>
+</div>

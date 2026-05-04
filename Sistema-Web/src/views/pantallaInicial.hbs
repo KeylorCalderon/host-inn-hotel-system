@@ -1,0 +1,29 @@
+<link rel='stylesheet' href="/css/pantallaInicial.css">
+<div class="box";  style="background-color: black; align-content: flex-center">
+    <div ><br><h3>Pantalla Inicial, Seleccione un Hotel</h3><br>
+        <a href="/registro/loginAdmin"> Iniciar Sesión Administrador</a>
+    </div>
+
+    <div style="margin-left: 49%; margin-top:-3%; margin-bottom:-3%"><img src="/logo1.png" alt="Logo de la empresa" width="200" height="200"></div>
+</div>
+
+
+<div class="container p-4">
+    <div class="row">
+        <div class="col-md-5 mx-auto">
+            {{#each hoteles}}
+            <div class="card">
+                <div class="card-header" style="text-align: center;" style="background-color: black;">
+                    <a href="/hotel/{{Id}}">
+                    <h4 class="card-title text uppercase" >{{Nombre}}</h4>
+                    </a>
+                </div>
+                <div class="card-body">
+                    <img width="400" height="225" src="data:image/png;base64,{{Foto}}"; alt="Imagen del hotel"; >
+                </div>
+            </div>
+            <br>
+            {{/each}}
+        </div>
+    </div>
+</div>

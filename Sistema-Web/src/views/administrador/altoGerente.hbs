@@ -1,0 +1,57 @@
+<!--Importa el css del alto gerente -->
+<link rel='stylesheet' href="/css/altoGerente.css">
+
+<!-- Navegación para seleccionar buscar y reservar o para ver la info general del hotel, siempre se pasa el hotel por el id-->
+<ul class="nav justify-content-end" style="background-color: black;">
+    <li class="nav-item">
+        <a class="nav-link" href="/administrador/altoGerente/{{admin.Id}}">Gestión Hoteles</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link" href="/administrador/altoGerente/listarEmpleados/{{admin.Id}}">Ver trabajadores</a>
+    </li>
+    <li class="nav-item">
+        <a class="nav-link" href="/">Cerrar Sesión</a>
+    </li>
+</ul>
+
+<div>
+    <h2 class="abs-center" style="color: gold;"> Bienvenido al módulo de Alto Gerente</h2>
+    <h3 class="abs-center" style="color: black;">{{admin.Nombre}} {{admin.Apellidos}}</h3>
+    <h3 class="abs-center" style="color: blue;">Lista de Hoteles</h3>
+</div>
+<hr size="8px" color="black" />
+<div>
+    {{#each hoteles}}
+    <div style="display: flex;">
+        <p style="flex-direction: column; padding-left: 4%;">
+            <b>{{Nombre}} </b><br />
+            <b>Ubicación:</b> <br />{{Ubicacion}} <br />
+            <b>Descripcion hotel:</b> <br />{{Descripcion}}<br />
+            <b>Facilidades:</b> <br />{{Comodidades}}<br />
+
+            <a href="/administrador/altoGerente/modificarHotel/{{../admin.Id}}/{{Id}}">
+                <input type="button" type="submit" class="btn btn-primary btn-block" style="width: 100px;"
+                    value="Modificar">
+            </a>
+
+            <a href="/administrador/altoGerente/eliminarHotel/{{../admin.Id}}/{{Id}}">
+                <input type="button" type="submit" class="btn btn-danger btn-block" style="width: 100px;"
+                    value="Eliminar">
+            </a>
+        </p>
+
+        <img style="margin-left: 10%;" width="400" height="225" src="data:image/png;base64,{{Foto}}" ;
+            alt="Imagen del hotel;">
+    </div>
+    <hr size="8px" color="black" />
+
+    {{/each}}
+</div>
+
+<div class="abs-center">
+    <form action="/administrador/altoGerente/ingresarHotel" method="POST">
+        <button type="submit" class="btn btn-warning btn-block" style="width: 150px;" name="idAdmin"
+            value="{{admin.Id}}">Ingresar Hotel</button>
+    </form>
+</div>
+<br>
